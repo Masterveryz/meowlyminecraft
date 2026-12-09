@@ -168,7 +168,7 @@ group = 'com.jerkyandbones'
 archivesBaseName = 'jerkyandbones-1.12.2'
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(8)
-sourceCompatibility = targetCompatibility = compileJava.sourceCompatibility = compileJava.targetCompatibility = '1.8'
+
 
 minecraft {
     // Official Forge 1.12.2 stable_39 mappings (uses Item#setTranslationKey)
